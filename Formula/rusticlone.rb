@@ -1,19 +1,19 @@
 class Rusticlone < Formula
   desc "Scheduled 3-2-1-1-0 backups for desktops and servers built on rustic profiles, with UI and notifications"
-  homepage "https://github.com/AlphaJack/rusticlone"
-  version "2.0.4"
+  homepage "https://alphajack.github.io/rusticlone"
+  version "2.1.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/AlphaJack/rusticlone/releases/download/v2.0.4/rusticlone-aarch64-apple-darwin.tar.gz"
-    sha256 "3e139c034b43b752d61be6a9b7514a5371f8608ab009b5a3f69ec00e4ef8b5fa"
+    url "https://github.com/AlphaJack/rusticlone/releases/download/v2.1.0/rusticlone-aarch64-apple-darwin.tar.gz"
+    sha256 "e5790eead8a9a0eca6f8dfe21e15f270df13b1200e6a00720d6f77cf6877d437"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AlphaJack/rusticlone/releases/download/v2.0.4/rusticlone-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "87a1f9276ae1e5ed0abc9f3af23f07383f9adefcd0b1a21e2687ab14493da8a0"
+      url "https://github.com/AlphaJack/rusticlone/releases/download/v2.1.0/rusticlone-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c55748e67855cd9cc30b31fe841b940716b41af2bddb4f10dfcaee18cbbc15f3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AlphaJack/rusticlone/releases/download/v2.0.4/rusticlone-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1daca177034b04b00dba99ee1f1a99cbaf37aafb2f2ee618eac8afe88d4cca39"
+      url "https://github.com/AlphaJack/rusticlone/releases/download/v2.1.0/rusticlone-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fa1b3a5d019acbf087e624f32913ebf41e40c312526e70c719b5920ab39efdaa"
     end
   end
   license "AGPL-3.0-or-later"
