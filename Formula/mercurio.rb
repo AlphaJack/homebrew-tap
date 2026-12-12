@@ -1,19 +1,19 @@
 class Mercurio < Formula
   desc "Apprise-compatible Rust library, CLI and HTTP server to send notifications to 150+ services via a single URL."
   homepage "https://alphajack.github.io/mercurio"
-  version "0.2.5"
+  version "0.2.6"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.5/mercurio-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "8cc218e0803454b3ffde4d9f18faabaa85ca7a4c44e8ffda214bd6dadba9a8cd"
+    url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.6/mercurio-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "680245360c605745baa3bee52b56260eec8b8bb8ed8006ebd1089c3e797baed1"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.5/mercurio-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "623ee88a563f36badaaa2d17f985522322a748f1c8c0f9263a67c90c2f3710f4"
+      url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.6/mercurio-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "d0a8ea02000702a9073a71653879d39bc90eba07ada4c551cdea64017fe24aae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.5/mercurio-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f8a514f40862bf9220f260bb3c58cfb566457485bc788deb15542f0f9ce6ad53"
+      url "https://github.com/AlphaJack/mercurio/releases/download/v0.2.6/mercurio-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "79d5ba8284af3ead593c343299fa2c5988dd045f93e7e1422e76c35d884e6786"
     end
   end
   license "Apache-2.0"
